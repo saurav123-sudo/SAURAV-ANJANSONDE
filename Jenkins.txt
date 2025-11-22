@@ -1,0 +1,29 @@
+Jenkins 
+
+ISnstallation of Jenkins 
+
+Four stages of Jenkins 
+Build 
+Test
+Deploy
+Checkout
+
+
+Maven installation 
+
+
+
+SonarQube
+
+
+Ec2 instance launch
+install java 
+adduser SonarQube 
+unzip
+link paste
+permission of chmod
+install Jenkins 
+code paste 
+and save apply code 
+
+

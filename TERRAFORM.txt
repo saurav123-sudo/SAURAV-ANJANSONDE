@@ -1,0 +1,75 @@
+TERRAFORM 
+
+
+1) Provider block
+ 
+      provider "aws"    {
+      region = "us-east-1"
+           }
+
+
+2) Required provider block
+
+          required provider    {
+     
+          resource =   "    "
+          version =    "    "
+             }
+
+
+3) Resource block
+
+      resource   "aws-instance"    {
+      name = "ec2"
+      region = "us-east-1"
+      Ami-id = "Ami....."
+      instance type = "t2.Micro"
+      key-pair = "kay-pair"
+      salient-side =
+             }
+
+
+4) Variable Block
+
+      variable  "side"      {
+      cider = 192.168.1.0/16
+      type = string
+             }
+
+
+5) Output Block
+
+
+   output = "instance-name"      {
+   value = aws. aws-instance . instance-name
+
+                    }
+
+
+
+
+
+
+COMMAND 
+
+browser link copy paste
+install terraform
+install aws-cli
+AWS Configure
+
+terraform int
+terraform validate
+terraform apply
+terraform plan 
+
+
+
+
+
+
+cat instance_details.txt
+
+
+
+
+

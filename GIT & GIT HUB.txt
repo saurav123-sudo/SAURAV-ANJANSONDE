@@ -1,0 +1,5 @@
+GIT & GIT HUB 
+List specific AWS services (EC2, S3,VPC, IAM, RDS, SNS, Route53, CloudFront, CloudWatch, Lambda, etc.) and tools (Git & Github, CloudFormation, Terraform). 
+Mention DevOps-specific skills like CI/CD pipelines, containerization (Docker, Kubernetes), automation tools, and scripting languages. 
+Include relevant certifications (e.g., AWS & DevOps Certified Developer). 
+  

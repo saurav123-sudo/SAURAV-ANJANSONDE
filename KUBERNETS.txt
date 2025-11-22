@@ -1,0 +1,111 @@
+KUBERNETS
+
+
+etcd -: Store a Data use of etcd
+
+
+
+
+
+
+
+Types Of Cluster
+
+1) Cloud Base Cluster
+    AWS / EKS 
+    Azure / AKS
+    GCP / GKE
+
+2) Containerized Cluster
+    Minikube
+    Kind 
+
+
+
+
+
+Create Cluster
+
+EC2 Instance launch
+Kubectl install
+Security key Create
+Security Credentials
+Install AWS CLI
+AWS configure
+eksctl create cluster ---name demo-ekscluster --region eu-north-1 --nodegroup-name nodegrp --node-type t3.micro   Create Cluster    
+Check Cluster EKS service 
+VPC Service by default all Created
+IAM Service Same
+
+Commands 
+Kubectl get svc                                                                          Check command                                                                                                                                      
+Kubectl get  pods
+Kubectl run nginx-pod --image nginx --restart =Never              Create pods
+Kubectl logs nginx-pod
+Kubectl delete pod nginx-pod
+Kubectl delete cluster --name demo-ekscluster --region eu-north-1          Delete Cluster
+
+
+
+nano pod.yaml                                Create Pods                     
+kubectl apply -f pod.yaml
+kubectl get pod
+kubectl get svc
+
+
+nano service.yaml
+kubectl apply -f service.yaml
+kubectl get service
+kubectl get svc
+
+
+
+--- Devide of command
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
